@@ -1,9 +1,9 @@
 | Languages |
 | --- |
 | Python |
-| TypeScript |
-|Julia|
+| Javascript |
 |R|
+|Julia|
 
 | Toronto Development </br> Communities |
 |---|
