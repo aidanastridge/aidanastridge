@@ -2,8 +2,10 @@
 | --- |
 | Python |
 | Javascript |
-|R|
-|Julia|
+| R |
+| SAS |
+| SQL |
+| Julia |
 
 | Toronto Development </br> Communities |
 |---|
